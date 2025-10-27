@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donation App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🩸 Blood Donation & Emergency Finder</h1>
+  </header>
+
+  <main class="container">
+    <!-- Register Donor Section -->
+    <section class="register-section">
+      <h2>Register as Donor</h2>
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="text" id="phone" placeholder="Contact Number">
+      <select id="blood">
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+        <option>O+</option>
+        <option>O-</option>
+      </select>
+      <input type="text" id="location" placeholder="City / Location">
+      <button onclick="registerDonor()">Register</button>
+    </section>
+
+    <!-- Find Donor Section -->
+    <section class="search-section">
+      <h2>Find Donor</h2>
+      <select id="searchBlood">
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+        <option>O+</option>
+        <option>O-</option>
+      </select>
+      <button onclick="findDonor()">Search</button>
+      <div id="donorList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Developed by A. Rooban Raj | ❤️ Donate Blood, Save Lives</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
